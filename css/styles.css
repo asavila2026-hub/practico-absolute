@@ -1,0 +1,29 @@
+*{
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+.contenedor{
+    margin: 20px;
+    padding: 20px;
+
+    background-color: #ffffff;
+    border: 3px solid #000000;
+}
+.bloque1{
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 5px solid #c0bcbc;
+}
+.bloque2{
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 5px solid #c0bcbc;
+}
+.bloque3{
+    margin: 20px;
+    padding: 50px;
+    background-color: #ffffff;
+    border: 5px solid #c0bcbc;
+}
